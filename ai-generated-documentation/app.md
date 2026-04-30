@@ -16,14 +16,7 @@ The code is written in Python and uses the Flask framework. There are no specifi
 
 4. Detailed Documentation
 
-Class: User
-- Description: Represents a user with a username and hashed password.
-- Methods:
-  1. verify_password(password: str) -> bool
-    - Description: Verifies if the provided password matches the hashed password stored in the User object.
-    - Parameters: password (str) - The password to be verified.
-    - Return Values: Boolean indicating whether the password is correct.
-    - Important Logic: Uses werkzeug.security.check_password_hash to securely compare hashed and provided passwords.
+
 
 Class: AuthService
 - Description: Handles user registration, authentication, and session management.
